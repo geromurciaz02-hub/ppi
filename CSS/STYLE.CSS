@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+/*---Fondo de toda la pagina---*/
+body{
+    color:rgb(17, 1, 34);
+}
+
+
+  /*---MENU---*/
+header{
+  background-color: rgb(181, 141, 182);
+  padding:20px;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+   color:rgb(51, 23, 37);
+  text-shadow: 1px 1px 2px rgb(255, 255, 255), 0 0 25px rgb(160, 147, 192), 0 0 5px rgb(255, 255, 255);
+
+}
+.centro{
+  padding: 25px;
+}
+.derecha{
+  padding: 25px;
+}
+
+/*---barra de botones---*/
+#menu{
+    width: 100%;
+    background-color: rgb(234, 211, 235);
+    display: flex;
+}
+/*---color del texto de los botones---*/
+a{
+  text-decoration: none;
+  color: rgb(51, 23, 37);
+}
+/*---fondo y borde de los botones---*/
+.menuprincipal{
+    background-color: rgb(248, 229, 238);
+    display: flex;
+    border-style:solid;
+    width: 125px;
+    border-color: rgb(234, 211, 235);
+    list-style-type: none;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+    padding: 5px;
+    justify-content:flex-end;
+    border-radius: 12px;
+}
+
+/*------*/
+ul{
+display: flex;
+justify-content: flex-end;
+width: 100%;
+}
+
+.menuprincipal:hover{
+    box-shadow: 4px 4px 5px rgb(rgb(195, 252, 204));
+    background-color: rgb(181, 141, 182);
+
+}
+
+/*--------slider imagenes--------*/
+
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 700px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */ 
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: rgb(26, 14, 46);
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #24043a;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #ffffff;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+/*----contenido----*/
+.contenido{
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  height: 560px;
+  display: flex;
+  margin: auto;
+}
+
+.texto1{
+  height: 150px;
+  display: flex;
+  margin: 20px;
+  align-items: center;
+}
+
+.texto2{
+  right: 20px;
+  display: flex;
+  margin: 20px;
+  align-items: center;
+}
+/*---cuadro verde---*/
+.izquierda{
+  background-color:#eed1ff;
+  width: 40%;
+  height: 530px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 550px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Caprasimo", serif;
+}
+/*---cuadro rosa---*/
+.centro{
+  background-color:#c8b1db;
+  width: 40%;
+  height: 540px;
+  margin: auto;
+  font-family: "Caprasimo", serif;
+}
+/*---cuadro azul---*/
+.derecha{
+   background-color:#c8b1db;
+  width: 40%;
+  height: 540px;
+  margin: auto;
+  font-family: "Caprasimo", serif;
+}
+/*---cuadro amarillo---*/
+.abajo{
+   background-color: #eed1ff;
+  width: 45%;
+  height: 550px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 550px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Caprasimo", serif;
+}
+.parrafo{
+  font-family: "Caprasimo", serif;
+  width: 90%;
+}
+.parrafo2{
+  width: 90%;
+  font-family: "Caprasimo", serif;
+}
+.parrafo3{
+  width: 90%;
+  font-family: "Caprasimo", serif;
+}
+.parrafo4{
+  width: 90%;
+  font-family: "Caprasimo", serif;
+}
+.titulo1{
+  font-family: "Caprasimo", serif;
+  font-weight: 1000;
+  font-style: normal;
+  text-shadow: 2px 2px rgba(185, 141, 255, 0.904);
+}
+.titulo2{
+  font-family: "Caprasimo", serif;
+  font-weight: 1000;
+  font-style: normal;
+  text-shadow: 2px 2px rgba(185, 141, 255, 0.904);
+}
+.titulo3{
+  font-family: "Caprasimo", serif;
+  font-weight: 1000;
+  font-style: normal;
+  text-shadow: 2px 2px rgba(185, 141, 255, 0.904);
+}
+.titulo4{
+  font-family: "Caprasimo", serif;
+  font-weight: 1000;
+  font-style: normal;
+  text-shadow: 2px 2px rgba(185, 141, 255, 0.904);
+}

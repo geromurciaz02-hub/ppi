@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Bitcount+Grid+Double+Ink:wght@100..900&family=Bitcount+Prop+Single+Ink:wght@100..900&family=Bitcount+Single+Ink:wght@100..900&family=Caprasimo&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/*---Fondo de toda la pagina---*/
+body {
+  background-image: url("../img/marco.png");
+}
+
+.contenido { 
+  width: 90%;
+  height: 80px;
+  float: left;
+  display: flex;
+  justify-content: space-between;
+}
+
+.titulo1 {
+  font-family: "Caprasimo", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 5px 5px 5px rgb(236, 204, 236);
+}
+
+.parrafo1 {
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+/*cuadro izquerda texto*/
+.izquierda {
+  width:  30%;
+  height: 500px;
+  justify-content: space-between;
+  background-color: rgb(203, 172, 204);
+  padding: 30px;
+  margin: 30px;
+}
+
+/*cuadro imagen */
+#derecha {
+  width:  85%;
+  height: 400px;
+  justify-content: space-between;  
+   padding: 60px;
+  margin: 40px;
+}
